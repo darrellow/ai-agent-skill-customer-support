@@ -1,9 +1,9 @@
-# Customer support replies
+# Customer support
 
-Turn a ticket, its account events, and the applicable support policy into a customer-facing reply. The skill also prepares an internal handoff when the next check belongs to another team.
+Use this skill to triage support requests, troubleshoot problems, explain policy, draft replies, or prepare follow-ups and escalations. Supply the customer conversation and any applicable product or account records.
 
-Use this repository's root as the skill directory. Point your agent at [SKILL.md](SKILL.md) and keep the references directory beside it.
+Use this repository root as the skill directory or point your agent at [SKILL.md](SKILL.md).
 
-Try asking “Draft a reply to the customer in this ticket. Use the attached export guide and job records, and prepare a handoff for any investigation the export team needs to do.”
+> Triage these support cases against our help center. Draft a reply for each customer and prepare a handoff for issues that need an account-level investigation.
 
-See the [incomplete export case](examples/incomplete-export.md) for a sample ticket and both drafts.
+The [incomplete export case](examples/incomplete-export.md) shows a customer reply paired with an internal handoff.

@@ -1,14 +1,20 @@
 ---
 name: ai-agent-skill-customer-support
-description: Draft a customer reply and, when needed, an internal handoff for a support ticket using the supplied conversation, account events, and product policy.
+description: Triage customer requests, troubleshoot reported problems, explain product and policy decisions, draft replies, and prepare escalations or follow-ups from the available case evidence.
 ---
 
-# Draft a support reply
+# Customer support
 
-Read the latest customer message alongside earlier attempts. Identify the outcome they want, what they have already tried, and the observation that prevents resolution. An account event can confirm that a job ran while the customer still has no usable result. Keep both facts in view.
+Identify the customer's desired outcome, current impact, and previous attempts before choosing a response. Use their words for what they observed. Match events, product behavior, and policy to the relevant account, plan, product version, and time.
 
-Find the part of the supplied policy that covers this customer's product, plan, and event date. If eligibility or account state is unclear, use the [evidence guide](references/ticket-evidence.md) to choose one question or internal check that would change the next step.
+## Route the case
 
-Open the reply with the customer's actual problem. Give the next action to the person who can take it. Include a time estimate only when the evidence establishes one for this case. Describe a refund, account change, or escalation as complete only when a record confirms completion.
+- **Usage question.** Identify the feature and starting state. Give the shortest procedure that reaches the requested outcome. Include what success looks like and any prerequisite that explains why a control might be missing.
+- **Unexpected behavior.** Establish the last successful step, expected result, and observed result. Prefer a low-effort check that separates plausible causes. If internal logs contain the answer, direct the check to the team that owns them.
+- **Account or policy request.** Look up the applicable rule and verify eligibility against the facts available. Explain the concrete effect and timing. A request to draft a response provides no evidence that a credit, cancellation, or other change has already occurred.
+- **Potential incident or escalation.** Check the extent of impact, correlate timestamps when available, and apply the team's existing priority criteria. Prepare a [handoff](references/team-handoff.md) with the smallest decision needed to unblock the customer.
+- **Follow-up or closure.** Compare the observed outcome to the customer's original goal. Record what worked, outstanding dependencies, and any owner or deadline actually established in the case.
 
-When another team must act, draft a separate [handoff](references/team-handoff.md) with the evidence that team can use. Keep internal identifiers and investigation notes in the handoff. Return the requested draft to the user.
+## Communicate the outcome
+
+Use the [ticket-reply guide](references/ticket-replies.md) to turn the investigation into a customer message. Lead with the answer or the next useful action. Give information at the reader's level of product knowledge and limit account details to what the audience needs. Separate a confirmed fix, a workaround, and a pending investigation when those have different implications for the customer.
